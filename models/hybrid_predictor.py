@@ -3,14 +3,13 @@ import numpy as np
 import pandas as pd
 import joblib
 
-from pathlib import Path
+from huggingface_hub import hf_hub_download
 
 
-# Locate and load the saved hybrid model
-MODEL_PATH = (
-    Path(__file__).resolve().parent.parent
-    / "bestmodel"
-    / "hybrid_random_forest_regressor.pkl"
+# Download and load the hybrid regression model from Hugging Face
+MODEL_PATH = hf_hub_download(
+    repo_id="Sharuk0026/planetary-defense-regression",
+    filename="hybrid_random_forest_regressor.pkl"
 )
 
 saved_artifact = joblib.load(MODEL_PATH)
