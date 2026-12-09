@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Large dataset (not required by deployed app)
+dataset/
+
+# Large regression model (will be hosted externally)
+bestmodel/hybrid_random_forest_regressor.pkl
